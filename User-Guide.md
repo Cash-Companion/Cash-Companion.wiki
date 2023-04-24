@@ -59,3 +59,33 @@ The page enables users to view all the expenses associated with the active accou
  
 
 ![image](https://user-images.githubusercontent.com/89613859/234105129-e3459441-ee5b-47c2-8777-730b57e97264.png)
+ 
+ 
+ 
+## Edit Spending Page
+The user has the ability to modify a spending record by altering the name, amount, date, category, and description.
+ 
+ 
+
+![image](https://user-images.githubusercontent.com/89613859/234129147-22d1991c-0b80-4f03-bb45-8d233cb64936.png)
+ 
+ 
+## Delete Spending
+The user is capable of removing the spending record.
+ 
+ 
+
+![image](https://user-images.githubusercontent.com/89613859/234129362-e11d519f-fbaa-4c50-994f-2cb73fe2d3cd.png)
+ 
+ 
+## Manage User Account
+The administrator has the authority to delete user accounts, while users must make a request to the administrator to have their accounts deleted.
+ 
+ 
+
+![image](https://user-images.githubusercontent.com/89613859/234129656-4ff4e9ab-826d-4188-b43d-c553649d8cd3.png)
+ 
+ 
+
+
+
