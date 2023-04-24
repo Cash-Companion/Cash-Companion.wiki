@@ -1,4 +1,4 @@
-# Installation
+## Installation
 * First, [install Meteor](https://docs.meteor.com/install.html). 
 * Second, go to https://github.com/Cash-Companion/Cash-Companion, and click the “Code” button.
 * Third, click the “Clone or download” button to download Cash Companion to your local file system. Using GitHub Desktop is a great choice if you use MacOS or Windows.
