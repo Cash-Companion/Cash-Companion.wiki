@@ -86,6 +86,11 @@ The administrator has the authority to delete user accounts, while users must ma
 ![image](https://user-images.githubusercontent.com/89613859/234129656-4ff4e9ab-826d-4188-b43d-c553649d8cd3.png)
  
  
+# Security notes, caveats, and disclaimers
+ 
+To safeguard the sensitive information of users, we refrain from storing extraneous data such as social security numbers. Additionally, we offer users the option to have their account deleted in the event that they no longer wish to utilize our application (by requesting the administrator). Please note that the developers hold no responsibility for any potential consequences resulting from the usage of this application.
+ 
 
+# License
 
 
